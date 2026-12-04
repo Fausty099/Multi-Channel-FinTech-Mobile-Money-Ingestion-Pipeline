@@ -235,7 +235,7 @@ def transform_all(bundle: RawDataBundle) -> TransformResult:
     }
 
     logger.info(
-        "Transform complete: %d valid ledger rows, %d quarantined, Net Revenue = GHS %,.2f",
+        "Transform complete: %d valid ledger rows, %d quarantined, Net Revenue = GHS %.2f",
         len(ledger),
         len(quarantine),
         audit_metrics["total_net_revenue_ghs"],
