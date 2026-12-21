@@ -31,7 +31,6 @@ Executed end-to-end via `python main.py` on deterministic synthetic Ghanaian fin
 3. **Quarantine Audit Log (`data/quarantine/unmatched_records.csv`):** Unmapped merchant transactions routed with explicit `quarantine_reason` codes so no transaction is silently lost.
 
 ## Project Structure
-
 ```text
 ├── data/
 │   ├── raw/                  # Synthetic source files (gitignored, generated on demand)
