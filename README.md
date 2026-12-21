@@ -1,4 +1,4 @@
-# Multi-Channel FinTech & Mobile Money Ingestion Pipeline
+# Multi-Channel FinTech & Mobile Money Ingestion Pipeline..
 
 An automated, modular Python ETL and financial reconciliation pipeline modeled after a Ghanaian payment aggregator. It ingests daily transaction and reference data from four heterogeneous systems, reconciles net platform revenue to the pesewa, and exports dual-purpose outputs for machine learning and executive reporting.
 
