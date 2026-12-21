@@ -18,11 +18,11 @@ Executed end-to-end via `python main.py` on deterministic synthetic Ghanaian fin
 * **End-to-End Runtime:** `0.43s`
 * **Raw Records Ingested:** `5,000` (`3,000` Mobile Money + `2,000` POS)
 * **Duplicates Removed:** `150` (`90` MoMo + `60` POS)
-* **Valid Reconciled Ledger:** `4,739` rows (`2,847` Mobile Money, `1,892` POS Card; `4,170` settled)
+* **Valid Reconciled Ledger:** `4,739` rows (`2,847` Mobile Money,  `1,892` POS Card; `4,170` settled)
 * **Audit & Preservation:** `200` guest/orphan KYC rows preserved & flagged (`kyc_tier = "UNKNOWN"`); `111` unmapped merchant rows isolated to quarantine
 * **Settled Gross Transaction Volume (GTV):** `GHS 951,524.39`
 * **Net Platform Revenue:** `GHS 9,540.61`
-* **Automated Reconciliation Gate:** `13 / 13` checks passed (`0.000000` GHS portfolio accounting drift)
+* **Automated Reconciliation Gate:** `13 / 13` checks passed (`0.000000`  GHS portfolio accounting drift)
 
 ## Outputs Generated
 
