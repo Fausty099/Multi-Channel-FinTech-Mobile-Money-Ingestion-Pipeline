@@ -15,7 +15,7 @@
 
 Executed end-to-end via `python main.py` on deterministic synthetic Ghanaian fintech data (`SEED = 42`):
 
-* **End-to-End Runtime:** `0.43s`
+* **End-to-End Runtime: ** `0.43s`
 * **Raw Records Ingested:** `5,000` (`3,000` Mobile Money + `2,000` POS)
 * **Duplicates Removed:** `150` (`90` MoMo + `60` POS)
 * **Valid Reconciled Ledger:** `4,739` rows (`2,847` Mobile Money, `1,892` POS Card; `4,170` settled)
