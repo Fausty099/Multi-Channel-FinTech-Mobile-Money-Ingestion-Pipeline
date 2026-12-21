@@ -9,7 +9,7 @@ An automated, modular Python ETL and financial reconciliation pipeline modeled a
 | `api_logs.json` | Nested JSON | Fact (Mobile Money) | Nested API payloads, missing optional latency keys, millisecond UNIX timestamps, duplicate webhook retries |
 | `pos_transactions.csv` | Plain-Text CSV | Fact (Card Terminals) | Out-of-order rows, 3 mixed timestamp formats, leading zeros on `terminal_id`, batch duplicates |
 | `merchant_fees.xlsx` | Multi-Tab Excel | Dimension (Pricing) | Multi-sheet ingestion (`merchants` + `fee_schedule`), whitespace/casing noise, tiered rates and GHS fee caps |
-| `users.db` | SQLite Database | Dimension (KYC) | Orphaned/guest user IDs preserved via `LEFT JOIN` and flagged rather than dropped; PII excluded from ML output |
+| `users.db` | SQLite Database | Dimension (KYC) | Orphaned/guest user IDs preserved via `LEFT JOIN` and flagged rather than dropped; PII excluded from ML output|
 
 ## Verified Benchmark Run
 
