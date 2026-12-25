@@ -44,5 +44,5 @@ Executed end-to-end via `python main.py` on deterministic synthetic Ghanaian fin
 │   ├── transform.py          # Stages 3-4: canonical schema, UTC sorting, joins, revenue & ML features
 │   ├── validate.py           # Stage 5: 13-check data quality & financial reconciliation gate
 │   └── load.py               # Stage 6: PyArrow Parquet, Quarantine CSV & OpenPyXL report writer
-├── main.py                   # CLI orchestrator
+├── main.py                   #CLI orchestrator
 └── requirements.txt
